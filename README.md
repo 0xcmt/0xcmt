@@ -1,28 +1,22 @@
 ```shell
- ██████╗███████╗██╗     ███████╗██████╗  ██████╗ ███╗   ██╗    ███╗   ██╗██╗  ██╗ ██████╗  ██████╗  ██████╗ 
-██╔════╝██╔════╝██║     ██╔════╝██╔══██╗██╔═══██╗████╗  ██║    ████╗  ██║██║  ██║██╔═████╗██╔═████╗██╔═████╗
-██║     █████╗  ██║     █████╗  ██████╔╝██║   ██║██╔██╗ ██║    ██╔██╗ ██║███████║██║██╔██║██║██╔██║██║██╔██║
-██║     ██╔══╝  ██║     ██╔══╝  ██╔══██╗██║   ██║██║╚██╗██║    ██║╚██╗██║╚════██║████╔╝██║████╔╝██║████╔╝██║
-╚██████╗███████╗███████╗███████╗██║  ██║╚██████╔╝██║ ╚████║    ██║ ╚████║     ██║╚██████╔╝╚██████╔╝╚██████╔╝
- ╚═════╝╚══════╝╚══════╝╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═══╝    ╚═╝  ╚═══╝     ╚═╝ ╚═════╝  ╚═════╝  ╚═════╝ 
+█▀▄▀█ █▀█ █░█ ▄▀█ █▀▄▀█ █▀▄▀█ █▀▀ █▀▄  █▀▄    █▀▄▀█ ▄▀█ █░█ █▀▄▀█ █▀█ █░█ █▀▄
+█░▀░█ █▄█ █▀█ █▀█ █░▀░█ █░▀░█ ██▄ █▄▀  █▄▀ ▄  █░▀░█ █▀█ █▀█ █░▀░█ █▄█ █▄█ █▄▀
 ```
 
-`▐▀` `-` `▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▌`
+`▐▀` `-` `▀▀▀▀▀▀▌`
 
 </html>
 <p align="center">
   
 [![Telegram](https://img.shields.io/badge/-0D1117?style=for-the-badge&logo=telegram&logoColor=4078c0)](https://t.me/M7rid)
 [![Discord](https://img.shields.io/badge/-0D1117?style=for-the-badge&logo=discord&logoColor=4078c0)](https://discord.com/invite/sVdmwUd2pz)
-[![Mastodon](https://img.shields.io/badge/-0D1117?style=for-the-badge&logo=mastodon&logoColor=4078c0)](https://mastodon.social/@myden)
+[![Mastodon](https://img.shields.io/badge/-0D1117?style=for-the-badge&logo=mastodon&logoColor=4078c0)](https://mastodon.social/@0xcmt)
 
 </p>
 </html>
 
-- Name: {[**`Mohammed`**](en.wikipedia.org/wiki/Muhammad_(name))}.
-- Age: {[**`17`**](en.wikipedia.org/wiki/17_(number))}
-- Learning: {[**`Rust`**](https://rust-lang.org)}, {[**`Java`**](www.java.com)}, {[**`JS`**](wwww.javascript.com)}/{[**`TS`**](www.typescriptlang.org/)}, {[**`Python`**](python.org)}, {[**`HTML`**](www.w3.org/html/)}+{[**`CSS`**](www.w3.org/Style/CSS/Overview.en.html)}.
-- Looking to collaborate on: {[**`Smithay`**](docs.rs/smithay/latest/smithay/)}, {[**`Vello`**]([docs.rs/smithay/latest/smithay/](docs.rs/vello/latest/vello/))}  & {[**`WGPU`**](https://wgpu.rs/)}.
-- Ask me about: {[**`Linux`**](www.linux.org)} on {[**`Gmail`**](mx7cie@gmail.com)}.
+- **`Learning:`** {[**`Rust`**](https://rust-lang.org)}.
+- **`Looking to collaborate on:`"" {[**`Smithay`**](docs.rs/smithay/latest/smithay/)}, {[**`Vello`**]([docs.rs/smithay/latest/smithay/](docs.rs/vello/latest/vello/))} & {[**`GPUI`**](https://gpui.rs/)}.
+- **`Ask me about:`** {[**`Linux`**](www.linux.org)} **`on`** {[**`Gmail`**](oxcerd@gmail.com)}.
 
-`▐▄` `-` `▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▌`
+`▐▄` `-` `▄▄▄▄▄▄▌`
