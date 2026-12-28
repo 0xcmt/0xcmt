@@ -16,7 +16,7 @@
 </html>
 
 - **`Learning:`** {[**`Rust`**](https://rust-lang.org)}.
-- **`Looking to collaborate on:`"" {[**`Smithay`**](docs.rs/smithay/latest/smithay/)}, {[**`Vello`**]([docs.rs/smithay/latest/smithay/](docs.rs/vello/latest/vello/))} & {[**`GPUI`**](https://gpui.rs/)}.
+- **`Looking to collaborate on:`** {[**`Smithay`**](docs.rs/smithay/latest/smithay/)}, {[**`Vello`**]([docs.rs/smithay/latest/smithay/](docs.rs/vello/latest/vello/))} & {[**`GPUI`**](https://gpui.rs/)}.
 - **`Ask me about:`** {[**`Linux`**](www.linux.org)} **`on`** {[**`Gmail`**](oxcerd@gmail.com)}.
 
 `▐▄` `-` `▄▄▄▄▄▄▌`
